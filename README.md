@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Campus Manager — Decoupled Headless Architecture
 
 A full-stack **Campus Manager** web application built with a **decoupled / headless architecture**:
@@ -103,3 +104,7 @@ Open `http://127.0.0.1:5173` in your browser. To point the client at a different
    Separating the Laravel backend from the React SPA establishes a strict JSON contract (`EventResource` + `FormRequest` validation) so the frontend and backend can evolve, scale, and deploy independently without coupling Blade/server-rendered views to client state.
 2. **Adding a React Native / Expo Mobile App Later:**
    Because all business logic, validation, filtering, and persistence live behind versionable `/api/*` JSON endpoints, a mobile client can reuse the exact same API and database with zero architectural rework—only adding token authentication (e.g., Sanctum) if user accounts are introduced.
+=======
+# campus-event-manager
+for school
+>>>>>>> 52b74f76c88fdcafcdd60e99747b6b5f63ec1e97
